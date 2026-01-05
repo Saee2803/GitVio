@@ -1,7 +1,7 @@
 <div id="top"></div>
 
 <p align="center">
-  <a href="https://github.com/devXprite/GitVio">
+  <a href="https://github.com/Saee2803/GitVio">
     <img src="_includes/GitVio.png" alt="Gitvio logo" width="300" />
   </a>
 </p>
